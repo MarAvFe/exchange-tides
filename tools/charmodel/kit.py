@@ -130,7 +130,9 @@ class Builder:
         a["nr"] = nr
         self.add("neck", self.limb((0, 0, z["shoulder"] - hh * 0.1), (0, 0, z["chin"] + hh * 0.2), nr, nr * 0.95, caps=False), "skin")
 
-        ua, fa = 0.30 * B, 0.27 * B
+        # Adult ratios: upper arm ~0.19 H, forearm ~0.15 H, hand ~0.11 H, so fingertips reach mid-thigh (~0.38 H).
+        # Expressed per body height B so stylised head counts keep arms proportional to the body.
+        ua, fa = 0.215 * B, 0.17 * B
         a["arms"] = {}
         for i, sx in enumerate((1, -1)):
             S = b.Vector(sx * sw * 0.88, 0, z["shoulder"] - lt * 0.6)
@@ -142,8 +144,8 @@ class Builder:
             W = E + d2 * fa
             self.add(f"upperarm{sx}", self.limb(S, E, lt * 1.15, lt * 0.95), "sleeve")
             self.add(f"forearm{sx}", self.limb(E, W, lt * 0.95, lt * 0.8), "sleeve")
-            hand_c = W + d2 * (lt * 1.1)
-            self.add(f"hand{sx}", self.ell(tuple(hand_c), lt * 0.75, lt * 0.55, lt * 1.05), "skin")
+            hand_c = W + d2 * (lt * 1.65)
+            self.add(f"hand{sx}", self.ell(tuple(hand_c), lt * 0.8, lt * 0.5, lt * 1.75), "skin")
             a["arms"][sx] = dict(S=S, E=E, W=W, d2=d2, hand=hand_c, fa=fa)
 
         hw = p["hip"] * B

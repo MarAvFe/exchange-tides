@@ -121,6 +121,12 @@ def checks(name, parts, p, masks):
         res.append((f"{lim}s left+right", L.X > 0 > Rr.X, f"x {L.X:.1f} / {Rr.X:.1f}"))
     res.append(("head above shoulders", head.min.Z > by["upperarm1"].bounding_box().max.Z - headh * 0.3, ""))
     res.append(("face faces -Y", by["nose"].center().Y < by["head"].center().Y - head.size.Y * 0.3, ""))
+    # Arm length: hanging fingertips reach mid-thigh on realistic bodies (~0.38 H).
+    if p["heads"] >= 6:
+        for i, sx in enumerate((1, -1)):
+            if p["arm_flex"][i] < 10 and p["elbow"][i] <= 20:
+                tip = by[f"hand{sx}"].bounding_box().min.Z / H
+                res.append((f"fingertips mid-thigh ({sx})", 0.33 <= tip <= 0.44, f"{tip:.2f} H"))
     # Every part is attached: BFS over touching parts starting at the torso.
     names = list(by); bbs = {n: by[n].bounding_box() for n in names}
     seen, todo = {"waistcoat"}, ["waistcoat"]

@@ -1,0 +1,11 @@
+{
+  "1_classic":  {"body": {}},
+  "2_chibi":    {"body": {"heads": 2.8, "shoulder": 0.18, "limb": 1.35, "eye": 2.2, "coat_flare": 1.15}},
+  "3_heroic":   {"body": {"heads": 8.2, "shoulder": 0.175, "hip": 0.065, "depth": 0.6}},
+  "4_stocky":   {"body": {"heads": 6.2, "shoulder": 0.18, "hip": 0.075, "limb": 1.3, "depth": 0.7, "coat_flare": 1.35}},
+  "5_lanky":    {"body": {"heads": 8.6, "shoulder": 0.13, "hip": 0.055, "limb": 0.75, "depth": 0.5}},
+  "6_lowpoly":  {"body": {"heads": 6.0, "eye": 1.4}, "tess": [0.03, 1.2]},
+  "7_toy":      {"body": {"heads": 4.0, "block": true, "limb": 1.25, "eye": 1.8, "shoulder": 0.19}},
+  "8_lookout":  {"body": {"arm_abd": [10, 18], "arm_flex": [5, 70], "elbow": [15, 60], "leg_stride": [18, -12],
+                          "knee": [25, 0]}, "add_accessories": ["spyglass"]}
+}

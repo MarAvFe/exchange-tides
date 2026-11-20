@@ -1,0 +1,9 @@
+{
+  "name": "Tobias Wren",
+  "paint_prompt": "a young clean-shaven blond man, naval gunner captain, navy blue frock coat with gold buttons and gold epaulettes, white cravat, cream waistcoat and breeches, black tricorne hat with gold trim, blond hair tied back, tall black boots",
+  "body": {},
+  "palette": {"coat": "#1a264d", "vest": "#ebe0c7", "legs": "#ebe0c7", "boots": "#1f1714",
+              "skin": "#f0bf99", "hair": "#dbb366", "hat": "#141a2e", "trim": "#d9a838"},
+  "props": {"coat": "frock", "hat": "tricorne", "hair": "queue", "beard": "none", "legwear": "tall_boots"},
+  "accessories": ["belt", "cravat", "epaulettes"]
+}

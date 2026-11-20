@@ -1,0 +1,10 @@
+{
+  "name": "Ines 'Ash' Calder",
+  "paint_prompt": "a confident brown-skinned woman smuggler with a grin, long wavy black hair, gold hoop earrings, short teal leather jacket, mustard yellow shirt, red sash at the waist, dark brown trousers, tall black boots",
+  "body": {"height": 168, "heads": 7.3, "shoulder": 0.13, "hip": 0.045, "waist_k": 0.56, "hip_k": 0.72,
+           "limb": 0.88, "depth": 0.52, "arm_abd": [14, 14]},
+  "palette": {"coat": "#1f5c5c", "vest": "#d1a438", "legs": "#3d2a1e", "boots": "#1a1210",
+              "skin": "#a8714f", "hair": "#1a1210", "trim": "#d9a838", "cuff": "#1f5c5c", "accent": "#8c1f1a"},
+  "props": {"coat": "jacket", "hat": "none", "hair": "long", "beard": "none", "legwear": "tall_boots"},
+  "accessories": ["sash", "earrings"]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Okoro Bale",
+  "paint_prompt": "a calm dark-skinned Black man, ship navigator, full black beard, green cloth head wrap, long mustard-olive travelling coat with green lapels and green cuffs, white shirt, brown belt, dark trousers, tall brown boots",
+  "body": {"height": 185, "heads": 7.4, "shoulder": 0.16, "hip": 0.065, "depth": 0.6, "limb": 1.1,
+           "coat_flare": 1.15},
+  "palette": {"coat": "#8a7a33", "vest": "#ede8db", "legs": "#2e2620", "boots": "#3d2616",
+              "skin": "#5c3a26", "hair": "#14100d", "hat": "#2e6b45", "trim": "#c79a38", "cuff": "#2e6b45"},
+  "props": {"coat": "long", "hat": "headwrap", "hair": "none", "beard": "full", "legwear": "tall_boots"},
+  "accessories": ["belt"]
+}
